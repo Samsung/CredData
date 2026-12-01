@@ -1,9 +1,9 @@
-META MD5 10c91dfa656d3bd94fdf3919126ff18e
+META MD5 0307389d06522a729c61a31fb35c1ae0
 DATA MD5 262245126b630f8f6955e081b6365219
-DATA: 17020109 interested lines. MARKUP: 64806 items
+DATA: 17020109 interested lines. MARKUP: 64977 items
 FileType           FileNumber    ValidLines    Positives    Negatives
 ---------------  ------------  ------------  -----------  -----------
-                          738        571986          487          841
+                          738        571986          487          844
 .04                         2           149            4
 .1                          2           641            2           10
 .admx                       1            26                         1
@@ -37,7 +37,7 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .creds                      1            10            2            1
 .crlf                       1            27            1
 .crt                        2          4979                       119
-.cs                       263         83355          251         1042
+.cs                       263         83355          251         1055
 .csp                        3           379                         8
 .csproj                     1            14                         1
 .csv                        1           109                        84
@@ -54,7 +54,7 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .erb                       13           323                        30
 .erl                        4            96                         7
 .ex                        26          4999            7          103
-.example                   25          2025           81           89
+.example                   25          2025           81           90
 .exs                       23          4804            8          193
 .ext                        5           211            1            6
 .fsproj                     1            75            1            2
@@ -62,9 +62,9 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .gd                         1            37                         1
 .gml                        3          3075                        16
 .gni                        3          5017                        17
-.go                      1268        714450         1595         6206
-.golden                     5          1168            1           50
-.gradle                    50          4295            8          142
+.go                      1268        714450         1595         6234
+.golden                     5          1168            1           51
+.gradle                    50          4295            8          143
 .graphql                    8           454            2           13
 .graphqls                   1            30                         1
 .groovy                    21          4978           25          196
@@ -74,8 +74,8 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .har                        6          2229           18            6
 .hbs                        1            51                         1
 .hpp                        1           237                         3
-.hs                        14          4140           30           58
-.html                     123         34355          191          145
+.hs                        14          4140           30           59
+.html                     123         34355          191          146
 .idl                        3          1625           37            7
 .iml                        6           699                        30
 .in                         7          2242           10           54
@@ -84,24 +84,24 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .ipynb                      6          4804           10           10
 .j                          1           241            4
 .j2                        32          6043            7          209
-.java                     654        141249          484         1455
+.java                     654        141249          484         1471
 .jenkinsfile                1            58            2            6
 .jinja2                     1            64                         2
-.js                       643        531263          868         3145
-.json                     918      13056188         2263        10489
+.js                       643        531263          868         3173
+.json                     918      13056188         2263        10539
 .jsp                       13          3202            1           47
 .jsx                        7           857                        15
 .jwt                        1             1            2
 .key                      115          3067          105           11
 .ks                         1            25            1
-.kt                       120         19864           69          377
+.kt                       120         19864           69          378
 .l                          1           982                         1
-.las                        1          6656                        36
+.las                        1          6656                        38
 .lasso                      1           230                         7
 .lasso9                     1           164                         5
 .ldif                       3           310           20            1
 .ldiff                      1            20                         1
-.ldml                       1          6656                        37
+.ldml                       1          6656                        39
 .leex                       1             9                         2
 .less                       4          3023                        20
 .lesser                     1           128
@@ -111,12 +111,12 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .lock                      11         45614                       138
 .log                        2           199           76           52
 .lua                       10          1924            3           39
-.m                         16         13358           22          195
+.m                         16         13358           22          196
 .manifest                   3           102            9            6
 .markdown                  38          5862           69           42
 .markerb                    3            12                         3
 .marko                      1            21                         2
-.md                       786        182448         1068         2480
+.md                       786        182448         1068         2490
 .mdx                        5           636            5            8
 .mjml                       1            18                         1
 .mjs                       19          4119           91          116
@@ -128,10 +128,10 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .mqh                        1          1023                         1
 .msg                        1         26644            1
 .mysql                      1            36                         2
-.ndjson                     2          5006           81          337
+.ndjson                     2          5006           81          340
 .nix                        1           114                         4
 .nolint                     1             2                         1
-.odd                        1          1281                        44
+.odd                        1          1281                        45
 .oracle                     1             9            1
 .original                  23           698           30            1
 .p8                         4            64            4
@@ -139,7 +139,7 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .patch                      3        109384            4           25
 .pbxproj                    1           941                         1
 .pem                       68          1551           67            3
-.php                      394         81495          178         1488
+.php                      394         81495          178         1490
 .pl                        16         14727            7           37
 .pm                        10          5224            1           30
 .po                         3          2994                        11
@@ -157,14 +157,14 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .pug                        2           193                         2
 .purs                       1            69                         4
 .pxd                        1           150            2            4
-.py                       887        293177          768         3897
+.py                       887        293177          768         3909
 .pyi                        4          1361                        10
 .pyp                        1           167                         1
 .python                     1           213
 .pyx                        2          1094                        24
 .r                          4            62            5            2
 .rake                       2            51                         4
-.rb                       838        127320          411         3077
+.rb                       838        127320          411         3082
 .re                         1            31                         1
 .red                        1           159                         1
 .release                    1            13                         4
@@ -174,24 +174,24 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .rexx                       1            92                         3
 .rnh                        1          1354                         5
 .rno                        1          7229                         2
-.rrc                       39          1404                       334
-.rs                        33          9859            4          218
+.rrc                       39          1404                       335
+.rs                        33          9859            4          220
 .rsa                        3             3                         3
 .rsc                        1           691                         1
 .rsp                       18          7739           24           37
-.rst                       91         34736           87          347
+.rst                       91         34736           87          348
 .rules                      1             6                         3
 .sample                     2            25            3            8
 .sbt                        3           570                         7
-.scala                     52          5600           38           95
+.scala                     52          5600           38           96
 .secrets                    1            11                         1
-.sh                       147         23137           86          479
+.sh                       147         23137           86          481
 .slim                       1           153                         3
 .smali                      1           775                        12
 .snap                       3          1708            7           11
 .spec                       2           332                         2
 .spin                       1           565                         1
-.sql                       25          6168          131           61
+.sql                       25          6168          131           63
 .storyboard                20          1802                       338
 .strings                   20          1240                       155
 .stub                       3            84                         6
@@ -205,31 +205,31 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .tf                        34          1731           20           34
 .tfstate                    6           431           35           25
 .tfvars                     1            31                         5
-.tl                         2          2161                       141
+.tl                         2          2161                       143
 .tmpl                       6           350                        12
 .token                      1             1            4
 .toml                      86          2471           62          258
 .tpl                        1            43                         1
 .travis                     1            34            2            4
 .ts                       610        108082          272         1991
-.tsx                       54          7914            1          125
-.txt                      325         89456         5264         5778
+.tsx                       54          7914            1          128
+.txt                      325         89456         5264         5791
 .utf8                       1            77                         1
 .vsmdi                      1             6            2            2
 .vue                       50          8736            1          165
-.xaml                      21          8103                       295
+.xaml                      21          8103                       307
 .xcscheme                   1           109                         1
 .xib                       11           503                       164
 .xsl                        1           311                         1
 .yaml                     173         32952          227          408
-.yml                      560         56585         1897         1386
+.yml                      560         56585         1897         1392
 .zsh                        6           872                        11
 .zsh-theme                  1            97                         1
-TOTAL:                  11565      17020109        18226        54121
+TOTAL:                  11565      17020109        18226        54348
 credsweeper result_cnt : 0, lost_cnt : 0, true_cnt : 0, false_cnt : 0
 Rules                             Positives    Negatives    Reported    TP    FP     TN     FN       FPR       FNR       ACC  PRC         RCL  F1
 ------------------------------  -----------  -----------  ----------  ----  ----  -----  -----  --------  --------  --------  -----  --------  ----
-API                                     253         4021                 0     0   4021    253  0.000000  1.000000  0.940805         0.000000
+API                                     253         4044                 0     0   4044    253  0.000000  1.000000  0.941122         0.000000
 AWS Client ID                           213           33                 0     0     33    213  0.000000  1.000000  0.134146         0.000000
 AWS Multi                                34           66                 0     0     66     34  0.000000  1.000000  0.660000         0.000000
 AWS S3 Bucket                            92            0                 0     0      0     92            1.000000  0.000000         0.000000
@@ -237,7 +237,7 @@ Akamai Credentials                        6            2                 0     0
 Alibaba Access Key ID                     1            0                 0     0      0      1            1.000000  0.000000         0.000000
 Alibaba Multi                             1            0                 0     0      0      1            1.000000  0.000000         0.000000
 Anthropic API Key                         1            0                 0     0      0      1            1.000000  0.000000         0.000000
-Auth                                   1280         3765                 0     0   3765   1280  0.000000  1.000000  0.746283         0.000000
+Auth                                   1280         3816                 0     0   3816   1280  0.000000  1.000000  0.748823         0.000000
 Azure Access Token                       24            0                 0     0      0     24            1.000000  0.000000         0.000000
 BASE64 Private Key                       39            4                 0     0      4     39  0.000000  1.000000  0.093023         0.000000
 BASE64 encoded PEM Private Key           12            0                 0     0      0     12            1.000000  0.000000         0.000000
@@ -249,7 +249,7 @@ CMD Secret                                1           18                 0     0
 CMD Token                                 6            3                 0     0      3      6  0.000000  1.000000  0.333333         0.000000
 CURL Options                             17            8                 0     0      8     17  0.000000  1.000000  0.320000         0.000000
 CURL User Password                        7            2                 0     0      2      7  0.000000  1.000000  0.222222         0.000000
-Credential                               96          603                 0     0    603     96  0.000000  1.000000  0.862661         0.000000
+Credential                               96          612                 0     0    612     96  0.000000  1.000000  0.864407         0.000000
 Docker Swarm Token                        2            0                 0     0      0      2            1.000000  0.000000         0.000000
 Dropbox App secret                       74          145                 0     0    145     74  0.000000  1.000000  0.662100         0.000000
 Facebook Access Token                     0            1                 0     0      1      0  0.000000            1.000000
@@ -265,11 +265,11 @@ Grafana Service Account Token             3            0                 0     0
 JSON Web Token                          182           61                 0     0     61    182  0.000000  1.000000  0.251029         0.000000
 JWK                                      80            3                 0     0      3     80  0.000000  1.000000  0.036145         0.000000
 Jira / Confluence PAT token               0            4                 0     0      4      0  0.000000            1.000000
-Key                                    4318        20901                 0     0  20901   4318  0.000000  1.000000  0.828780         0.000000
+Key                                    4318        21011                 0     0  21011   4318  0.000000  1.000000  0.829523         0.000000
 MailGun API Key                           8            0                 0     0      0      8            1.000000  0.000000         0.000000
 NKEY Seed                                60            0                 0     0      0     60            1.000000  0.000000         0.000000
 NTLM Token                              126            0                 0     0      0    126            1.000000  0.000000         0.000000
-Nonce                                   178          115                 0     0    115    178  0.000000  1.000000  0.392491         0.000000
+Nonce                                   178          116                 0     0    116    178  0.000000  1.000000  0.394558         0.000000
 OTP / 2FA Secret                         64            3                 0     0      3     64  0.000000  1.000000  0.044776         0.000000
 Other                                     0           20                 0     0     20      0  0.000000            1.000000
 PASERK Keys                              72            8                 0     0      8     72  0.000000  1.000000  0.100000         0.000000
@@ -284,14 +284,14 @@ PuTTY Private Key                         9            0                 0     0
 SQL Password                             44           14                 0     0     14     44  0.000000  1.000000  0.241379         0.000000
 Salesforce Credentials                    6            0                 0     0      0      6            1.000000  0.000000         0.000000
 Salt                                     90          130                 0     0    130     90  0.000000  1.000000  0.590909         0.000000
-Secret                                 1594         2494                 0     0   2494   1594  0.000000  1.000000  0.610078         0.000000
+Secret                                 1594         2496                 0     0   2496   1594  0.000000  1.000000  0.610269         0.000000
 Slack Token                              15            1                 0     0      1     15  0.000000  1.000000  0.062500         0.000000
 Stripe Credentials                        2            0                 0     0      0      2            1.000000  0.000000         0.000000
 Tencent WeChat API App ID                47            0                 0     0      0     47            1.000000  0.000000         0.000000
-Token                                  1208         5302                 0     0   5302   1208  0.000000  1.000000  0.814439         0.000000
+Token                                  1208         5333                 0     0   5333   1208  0.000000  1.000000  0.815319         0.000000
 Twilio Credentials                       30           39                 0     0     39     30  0.000000  1.000000  0.565217         0.000000
 Twilio Multi                              1            0                 0     0      0      1            1.000000  0.000000         0.000000
 URL Credentials                         228          445                 0     0    445    228  0.000000  1.000000  0.661218         0.000000
 UUID                                   2539         3716                 0     0   3716   2539  0.000000  1.000000  0.594085         0.000000
 WunderGraph API Key                      11            0                 0     0      0     11            1.000000  0.000000         0.000000
-                                      18226        54121           0     0     0  54121  18226  0.000000  1.000000  0.748075         0.000000
+                                      18226        54348           0     0     0  54348  18226  0.000000  1.000000  0.748863         0.000000
