@@ -161,7 +161,7 @@ def get_prefix(value: str) -> str | None:
         "AKIA", "ABIA", "ACCA", "AGPA", "AIDA", "AIPA", "AKIA", "ANPA",
         "ANVA", "AROA", "APKA", "ASCA", "ASIA", "AIza", "AKGP", "LTAI",
         "ya29.", "pass:", "salt:", "akab-", "PMAK-", "PMAT-", "xapp-", "pplx-",
-        "hooks.slack.com/services/",
+        "hooks.slack.com/services/", "xoxe.xoxp-",
     ]:
         if value.startswith(prefix):
             return prefix
@@ -174,10 +174,10 @@ def get_obfuscated_value(value, meta_row: MetaRow):
         obfuscated_value = value
     elif "Basic Authorization" in meta_row.Category:
         obfuscated_value = obfuscate_basic_auth(value)
-    elif (value.startswith('1//0') and GOOGLEAPI_PATTERN.match(value) \
-          or value.startswith('phc_') and 40 <= len(value) <= 60 \
-          or value.startswith('key-') and 36 == len(value) \
-          or value.startswith('squ_') and 44 == len(value) \
+    elif (value.startswith('1//0') and GOOGLEAPI_PATTERN.match(value)
+          or value.startswith('phc_') and 40 <= len(value) <= 60
+          or value.startswith('key-') and 36 == len(value)
+          or value.startswith('squ_') and 44 == len(value)
           or value.startswith("xox") and 15 <= len(value) and value[3] in "abeoprst" and '-' == value[4]
     ):
         obfuscated_value = value[:4] + generate_value(value[4:])
