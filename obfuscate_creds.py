@@ -141,7 +141,7 @@ def obfuscate_crc32_base62(value):
     data = token.encode('ascii', errors="strict")
     crc32sum = binascii.crc32(data)
     crc32data = crc32sum.to_bytes(length=4, byteorder="big")
-    crc32sign = base62.encodebytes(crc32data)
+    crc32sign = base62.encodebytes(crc32data).rjust(6, '0')
     obfuscated_value = value[:4] + token + crc32sign
     return obfuscated_value
 
