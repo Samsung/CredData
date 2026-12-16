@@ -1,6 +1,6 @@
-META MD5 7299be33e7789e6d2b6752f00d9d8031
+META MD5 8dd0effc3c3457f1cd44109c35f2c0ba
 DATA MD5 569ccf19e4c1db8bf61243c02989b3d3
-DATA: 17020109 interested lines. MARKUP: 64977 items
+DATA: 17020109 interested lines. MARKUP: 64978 items
 FileType           FileNumber    ValidLines    Positives    Negatives
 ---------------  ------------  ------------  -----------  -----------
                           738        571986          487          844
@@ -9,7 +9,7 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .admx                       1            26                         1
 .adoc                       1           158           18            5
 .api                        2           118                         4
-.asciidoc                 101         15394           68          350
+.asciidoc                 101         15394           69          350
 .axaml                      5           286                         9
 .backup                     1            62            2
 .bash                       2          2158                         5
@@ -225,7 +225,7 @@ FileType           FileNumber    ValidLines    Positives    Negatives
 .yml                      560         56585         1897         1392
 .zsh                        6           872                        11
 .zsh-theme                  1            97                         1
-TOTAL:                  11565      17020109        18226        54348
+TOTAL:                  11565      17020109        18227        54348
 credsweeper result_cnt : 0, lost_cnt : 0, true_cnt : 0, false_cnt : 0
 Rules                             Positives    Negatives    Reported    TP    FP     TN     FN       FPR       FNR       ACC  PRC         RCL  F1
 ------------------------------  -----------  -----------  ----------  ----  ----  -----  -----  --------  --------  --------  -----  --------  ----
@@ -252,6 +252,7 @@ CURL User Password                        7            2                 0     0
 Credential                               96          612                 0     0    612     96  0.000000  1.000000  0.864407         0.000000
 Docker Swarm Token                        2            0                 0     0      0      2            1.000000  0.000000         0.000000
 Dropbox App secret                       74          145                 0     0    145     74  0.000000  1.000000  0.662100         0.000000
+Elastic API Key                           1            0                 0     0      0      1            1.000000  0.000000         0.000000
 Facebook Access Token                     0            1                 0     0      1      0  0.000000            1.000000
 Firebase Domain                          39            0                 0     0      0     39            1.000000  0.000000         0.000000
 Github Classic Token                      1            0                 0     0      0      1            1.000000  0.000000         0.000000
@@ -294,4 +295,4 @@ Twilio Multi                              1            0                 0     0
 URL Credentials                         228          445                 0     0    445    228  0.000000  1.000000  0.661218         0.000000
 UUID                                   2539         3716                 0     0   3716   2539  0.000000  1.000000  0.594085         0.000000
 WunderGraph API Key                      11            0                 0     0      0     11            1.000000  0.000000         0.000000
-                                      18226        54348           0     0     0  54348  18226  0.000000  1.000000  0.748863         0.000000
+                                      18227        54348           0     0     0  54348  18227  0.000000  1.000000  0.748853         0.000000
